@@ -2,7 +2,7 @@
 
 A smart keyless controller project for the **Kymco Xciting 400i** built around an **ESP32**, an **R503 fingerprint sensor**, and **Siri Shortcuts** integration.
 
-![Kymco Xciting 400i Keyless](screenshots/hero-keyless-esp32-r503-siri.svg)
+![Kymco Xciting 400i Keyless](screenshots/hero-keyless-v2.svg)
 
 ## What it is
 
