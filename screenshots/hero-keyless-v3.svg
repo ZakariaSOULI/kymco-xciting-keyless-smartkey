@@ -32,19 +32,30 @@
     <text x="140" y="260" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9aa8bc" text-anchor="middle">Wi-Fi Controller</text>
   </g>
 
-  <!-- R503 card (changed only this one) -->
+  <!-- R503 card (updated to match the real module style) -->
   <g transform="translate(460 190)" filter="url(#shadow)">
     <rect x="0" y="0" rx="24" width="280" height="280" fill="#1b2433" stroke="#334155" stroke-width="2"/>
-    <!-- R503 module: simple clean icon -->
-    <g transform="translate(95 48)">
-      <rect x="0" y="28" rx="16" width="90" height="120" fill="#e5e7eb" stroke="#9ca3af" stroke-width="2"/>
-      <rect x="10" y="0" rx="14" width="70" height="46" fill="#374151" stroke="#6b7280" stroke-width="2"/>
-      <circle cx="45" cy="23" r="14" fill="#111827" stroke="#60a5fa" stroke-width="2"/>
-      <path d="M45 15 v4 M45 27 v4 M37 23 h4 M49 23 h4" stroke="#93c5fd" stroke-width="1.8" stroke-linecap="round"/>
-      <path d="M39 18c3-4 9-4 12 0 M36 23c0-6 4-10 9-10s9 4 9 10" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-linecap="round"/>
-      <rect x="38" y="150" width="14" height="20" rx="4" fill="#9ca3af"/>
-      <path d="M45 170 v18" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
-      <path d="M32 196 h26" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(90 40)">
+      <!-- metal ring -->
+      <ellipse cx="50" cy="48" rx="54" ry="24" fill="#d8dde3" stroke="#9aa6b3" stroke-width="3"/>
+      <ellipse cx="50" cy="48" rx="44" ry="18" fill="#cfd6de" stroke="#b3bcc8" stroke-width="2"/>
+      <!-- black sensor top -->
+      <ellipse cx="50" cy="42" rx="34" ry="14" fill="#2a2f36" stroke="#111827" stroke-width="2"/>
+      <ellipse cx="50" cy="40" rx="28" ry="10" fill="#3a3f47" opacity="0.9"/>
+      <!-- body -->
+      <path d="M10 58 C10 90, 18 130, 30 155 C36 168, 64 168, 70 155 C82 130, 90 90, 90 58" fill="#f1f3f5" stroke="#aeb7c2" stroke-width="3"/>
+      <!-- seam line -->
+      <path d="M16 86 C20 120, 30 145, 40 160" fill="none" stroke="#c7ced7" stroke-width="2"/>
+      <path d="M84 86 C80 120, 70 145, 60 160" fill="none" stroke="#c7ced7" stroke-width="2"/>
+      <!-- connector stub -->
+      <rect x="39" y="165" width="22" height="18" rx="4" fill="#e5e7eb" stroke="#aeb7c2" stroke-width="2"/>
+      <!-- wires -->
+      <path d="M42 183 C42 205, 30 210, 30 235" fill="none" stroke="#ef4444" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M47 183 C47 210, 45 215, 45 238" fill="none" stroke="#111827" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M53 183 C53 210, 58 215, 60 238" fill="none" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M58 183 C58 205, 72 210, 75 235" fill="none" stroke="#22c55e" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M52 183 C52 220, 50 225, 52 245" fill="none" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M56 183 C56 220, 66 228, 68 248" fill="none" stroke="#f8fafc" stroke-width="3.5" stroke-linecap="round"/>
     </g>
     <text x="140" y="235" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#eef2f7" text-anchor="middle" font-weight="700">R503</text>
     <text x="140" y="260" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9aa8bc" text-anchor="middle">Fingerprint Sensor</text>
